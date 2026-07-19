@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="CanvasVerse — a curated museum of AI-born art." />
+    <title>CanvasVerse — The AI Art Museum</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <a class="brand" href="#top" aria-label="CanvasVerse home"><span class="brand-mark">CV</span><span>CanvasVerse</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#explore">Explore</a><a href="#exhibitions">Exhibitions</a><a href="#artists">Artists</a>
+      </nav>
+      <button class="header-action" data-open-artwork="featured" type="button">View masterpiece <span>↗</span></button>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-image" role="img" aria-label="A grand fantasy museum filled with art"></div>
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow">The contemporary museum of imagined worlds</p>
+          <h1 id="hero-title">Where algorithms<br /><em>become art.</em></h1>
+          <p class="hero-copy">A living collection of visionary work created at the edge of human imagination and machine intelligence.</p>
+          <a class="button button-light" href="#explore">Enter the gallery <span>↓</span></a>
+        </div>
+        <div class="hero-caption"><span>Featured work</span><span id="hero-artwork-title"></span><span class="hero-line"></span><span id="hero-artist"></span></div>
+        <div class="hero-number">01 <span>/ 75</span></div>
+      </section>
+
+      <section class="intro section-wrap">
+        <p class="eyebrow ink">A museum without walls</p>
+        <div class="intro-grid"><h2>Every image begins with a<br /><em>thought worth seeing.</em></h2><p>CanvasVerse brings together distinct visual languages, artist stories, and generative tools in a single evolving collection. Take your time — each work has a world behind it.</p></div>
+      </section>
+
+      <section class="categories section-wrap" id="explore" aria-labelledby="categories-title">
+        <div class="section-heading"><div><p class="eyebrow ink">Explore the collection</p><h2 id="categories-title">Fifteen ways to <em>see differently.</em></h2></div><div class="collection-count">15 collections<br />75 original works</div></div>
+        <div class="category-grid" id="category-grid"></div>
+      </section>
+
+      <section class="feature-band" id="featured-work" aria-labelledby="featured-title">
+        <div class="feature-visual" id="feature-image"></div>
+        <div class="feature-copy"><p class="eyebrow">Work in focus</p><p class="work-index">01 / 75</p><h2 id="featured-title"></h2><p class="feature-description" id="feature-description"></p><button class="text-button" data-open-artwork="featured" type="button">Discover the story <span>→</span></button></div>
+      </section>
+
+      <section class="gallery section-wrap" aria-labelledby="gallery-title">
+        <div class="section-heading compact"><div><p class="eyebrow ink">The collection</p><h2 id="gallery-title">Fresh from the <em>atelier.</em></h2></div><div class="filter-bar" id="filter-bar" aria-label="Filter art by category"></div></div>
+        <div class="artwork-grid" id="artwork-grid"></div>
+        <button class="button button-dark" id="show-more" type="button">Explore all 75 works <span>→</span></button>
+      </section>
+
+      <section class="exhibitions section-wrap" id="exhibitions" aria-labelledby="exhibitions-title">
+        <div class="section-heading"><div><p class="eyebrow ink">Current exhibitions</p><h2 id="exhibitions-title">Rooms made for <em>wonder.</em></h2></div><p class="section-note">Curated journeys through the ideas shaping visual culture now.</p></div>
+        <div class="exhibition-grid" id="exhibition-grid"></div>
+      </section>
+
+      <section class="artists section-wrap" id="artists" aria-labelledby="artists-title">
+        <div class="section-heading compact"><div><p class="eyebrow ink">The artists</p><h2 id="artists-title">Humans behind the <em>prompts.</em></h2></div><button class="text-button" id="toggle-artists" type="button">Meet all 20 <span>→</span></button></div>
+        <div class="artist-grid" id="artist-grid"></div>
+      </section>
+
+      <section class="newsletter"><p class="eyebrow">A note from the museum</p><h2>New worlds, delivered <em>occasionally.</em></h2><p>Exhibition openings, artist studio notes, and works that deserve your attention.</p><form id="newsletter-form"><label class="sr-only" for="email">Email address</label><input id="email" type="email" placeholder="Your email address" required /><button class="button button-light" type="submit">Subscribe <span>→</span></button></form><p class="form-message" id="form-message" aria-live="polite"></p></section>
+    </main>
+
+    <footer><a class="brand" href="#top"><span class="brand-mark">CV</span><span>CanvasVerse</span></a><p>© 2026 CanvasVerse GenAI. A digital collection of imagined art.</p><a href="#top">Back to top ↑</a></footer>
+
+    <dialog class="artwork-dialog" id="artwork-dialog" aria-labelledby="dialog-title"><button class="dialog-close" id="dialog-close" aria-label="Close artwork details" type="button">×</button><div class="dialog-image" id="dialog-image"></div><div class="dialog-content"><p class="eyebrow ink" id="dialog-category"></p><h2 id="dialog-title"></h2><p class="dialog-description" id="dialog-description"></p><dl id="dialog-meta"></dl><div class="tag-list" id="dialog-tags"></div><details><summary>View creation prompt</summary><p id="dialog-prompt"></p></details></div></dialog>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

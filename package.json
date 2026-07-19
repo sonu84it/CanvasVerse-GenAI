@@ -1,0 +1,10 @@
+{
+  "name": "canvasverse-genai",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "python3 -m http.server 4173",
+    "check": "node --check src/main.js && node --check src/data/gallery-data.js"
+  }
+}
