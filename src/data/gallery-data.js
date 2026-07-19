@@ -3,7 +3,7 @@
  * replace an image at that filename when a final AI render arrives. `fallbackImage`
  * is only used by the interface while a local render is not yet present.
  */
-const ASSET_ROOT = '/public/images';
+const ASSET_ROOT = 'public/images';
 
 const coverFallbacks = {
   landscape: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1600&q=88',
